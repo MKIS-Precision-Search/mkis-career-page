@@ -70,7 +70,7 @@ export const jobs: Job[] = [
       ],
       compensationDisplay: 'Compensation discussed confidentially during the search process.',
       employmentType: 'FULL_TIME',
-      datePosted: '2026-11-07',
+      datePosted: '2026-12-04',
       validThrough: '2027-02-05',
       confidential: true,
     },

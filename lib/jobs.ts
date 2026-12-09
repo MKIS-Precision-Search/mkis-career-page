@@ -33,6 +33,44 @@ export type Job = {
 // Swapping this for a real data source later means replacing this file's
 // export, not touching any page or component.
 export const jobs: Job[] = [
+  /* MKIS-AUTO:technical-sales-manager-38 START (provisional slug -- managed by the MKIS ATS, do not edit by hand) */
+    {
+      slug: 'technical-sales-manager-38',
+      title: 'Technical Sales Manager',
+      reference: 'MKIS-JO-38',
+      location: 'Gainesville, FL',
+      locationType: 'On-site',
+      city: 'Gainesville',
+      region: 'FL',
+      country: 'US',
+      classification: 'Executive Search',
+      summary: 'Our client is an esteemed Florida-based manufacturer of precision sensor technology and data acquisition systems for aerospace test and measurement.',
+      description: 'Our client is an esteemed Florida-based manufacturer of precision sensor technology and data acquisition systems for aerospace test and measurement. its MEMS-based sensors and wireless data acquisition systems are used by NASA centers, U.S. Air Force research labs, defense primes, and universities.\n\nThe role is dedicated  with a mandate to grow product sales. This is a technical sale to engineers and scientists, not a commodity sale. The buyer is the specifying engineer - the person who chooses the instrument and champions it inside their organization.',
+      responsibilities: [
+        'Own direct B2B sales of the full product portfolio to end users in aerospace, defense, and test and measurement. You sell direct - there is no channel to manage.',
+        'Win the specifying engineer on technical merit. Purchasing handles the paperwork; the sale is won on the technology.',
+        'Work a warm base of qualified contacts, re-engaging people who already know the company and its products.',
+        'Hunt new business on the data acquisition side, where the market is broad and largely unworked.',
+        'Spot new application spaces for the sensors. Recent examples include blast measurement for the Army and structural health monitoring for bridges.',
+        'Build the commercial function: regular customer contact, trade shows, and a repeatable outreach rhythm.',
+        'Represent the company at industry events and trade shows.',
+        'Travel to customer sites across the U.S.  Plus NASA facilities and Air Force labs.',
+      ],
+      requirements: [
+        'A real engineering background. Electrical or mechanical engineering preferred; an engineering technology degree is fine with the right sales track record.',
+        'Hands-on experience with data acquisition systems, in an engineering role or selling them. This is the priority - you must understand sample rates, filtering, and system configuration well enough never to sell an instrument that would produce bad data.',
+        'A systems-level view. Comfortable piecing together the blocks at a high level: wireless links, routers, access points, fiber runs.',
+        'A self-starter engineer who enjoys being in front of customers. Aerospace and defense market knowledge.',
+        'U.S. citizen able to obtain and maintain a U.S. security clearance. No active clearance is required.',
+        'Willing to travel throughout the domestic US.',
+      ],
+      compensationDisplay: 'Compensation discussed confidentially during the search process.',
+      employmentType: 'FULL_TIME',
+      datePosted: '2026-12-09',
+      validThrough: '2027-03-09',
+      confidential: true,
+    },
+  /* MKIS-AUTO:technical-sales-manager-38 END */
   /* MKIS-AUTO:estimator-36 START (provisional slug -- managed by the MKIS ATS, do not edit by hand) */
     {
       slug: 'estimator-36',

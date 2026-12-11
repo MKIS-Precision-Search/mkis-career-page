@@ -33,6 +33,45 @@ export type Job = {
 // Swapping this for a real data source later means replacing this file's
 // export, not touching any page or component.
 export const jobs: Job[] = [
+  /* MKIS-AUTO:program-coordinator-39 START (provisional slug -- managed by the MKIS ATS, do not edit by hand) */
+    {
+      slug: 'program-coordinator-39',
+      title: 'Program Coordinator',
+      reference: 'MKIS-JO-39',
+      location: 'Cleveland, OH',
+      locationType: 'On-site',
+      city: 'Cleveland',
+      region: 'OH',
+      country: 'US',
+      classification: 'Executive Search',
+      summary: 'Our client is a Northeast Ohio provider of enterprise-class physical security systems and managed services: video surveillance, access control, intrusion detection, and a network operations center that monitors it all.',
+      description: 'Our client is a Northeast Ohio provider of enterprise-class physical security systems and managed services:\n\nvideo surveillance, access control, intrusion detection, and a network operations center that monitors it all.\n\nSince 1998 the company has helped businesses and public-sector organizations protect their people, property,\n\nand critical assets.',
+      responsibilities: [
+        'Draft system designs and build quotes for a Fortune 500 program',
+        'Second point of contact for the client on routine requests and status',
+        'Assemble quarterly business review materials',
+        'Set up and administer projects in ConnectWise through closeout',
+        'Track schedules, change orders, and punch list items to closure',
+      ],
+      requirements: [
+        '3 years in project coordination, inside sales support, estimating, drafting, or customer service - security,',
+        'low-voltage, AV, IT, or construction a plus.',
+        'Communication skills fit for direct client contact.',
+        'Word, Excel, Outlook; quick to learn new business systems.',
+        'Organized enough to run multiple deadlines and detailed documentation without dropping either.',
+        'Valid driver\'s license; able to travel to client sites',
+        'Working knowledge of video surveillance, access control, and IP networking.',
+        'ConnectWise or comparable PSA experience.',
+        'Exposure to gross margin, quoting, or job costing.',
+        'Industry certifications or manufacturer training, or the willingness to earn them in year one.',
+      ],
+      compensationDisplay: 'Compensation discussed confidentially during the search process.',
+      employmentType: 'FULL_TIME',
+      datePosted: '2026-12-11',
+      validThrough: '2027-03-11',
+      confidential: true,
+    },
+  /* MKIS-AUTO:program-coordinator-39 END */
   /* MKIS-AUTO:technical-sales-manager-38 START (provisional slug -- managed by the MKIS ATS, do not edit by hand) */
     {
       slug: 'technical-sales-manager-38',
